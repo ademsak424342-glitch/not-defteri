@@ -22,13 +22,13 @@ jobs:
         with:
           gradle-version: '7.6.4'
 
-      - name: Install Android 33 Build Tools
-        run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "build-tools;33.0.2" "platforms;android-33"
+      - name: Install Android 32 Build Tools
+        run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "build-tools;32.0.0" "platforms;android-32"
 
       - name: Build Android 6 APK
         run: |
           npm install -g cordova
-          cordova platform add android@12.0.1
+          cordova platform add android@11.0.0
           cordova build android
 
       - uses: actions/upload-artifact@v4
