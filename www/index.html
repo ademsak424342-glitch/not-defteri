@@ -6,28 +6,27 @@
   <meta http-equiv="Content-Security-Policy" content="default-src * 'unsafe-inline' 'unsafe-eval' data: blob:;">
   <title>Not defteri</title>
   <style>
-    body, html {
+    html, body {
       margin: 0;
       padding: 0;
+      width: 100%;
       height: 100%;
+      overflow: hidden;
       background-color: #121212;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: sans-serif;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+      display: block;
     }
   </style>
 </head>
 <body>
-  <p>Yükleniyor...</p>
+  <iframe id="appFrame" allow="clipboard-read; clipboard-write"></iframe>
   <script>
-    var p1 = "https://";
-    var p2 = "shy-poetry-f9f9.ademsak76";
-    var p3 = ".workers.dev";
-    setTimeout(function() {
-      window.location.href = p1 + p2 + p3;
-    }, 300);
+    var u = "https://" + "shy-poetry-f9f9" + ".ademsak76." + "workers.dev";
+    document.getElementById("appFrame").src = u;
   </script>
 </body>
 </html>
