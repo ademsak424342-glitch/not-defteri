@@ -1,11 +1,32 @@
-<?xml version='1.0' encoding='utf-8'?>
-<widget id="com.notdefteri.app" version="1.0.0" xmlns="http://w3.org" xmlns:cdv="http://apache.org">
-    <name>Not defteri</name>
-    <description>Not defteri uygulaması</description>
-    <content src="index.html" />
-    <access origin="*" />
-    <allow-navigation href="*" />
-    <preference name="android-minSdkVersion" value="23" />
-    <preference name="android-targetSdkVersion" value="28" />
-    <preference name="android-compileSdkVersion" value="32" />
-</widget>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="Content-Security-Policy" content="default-src * 'unsafe-inline' 'unsafe-eval' data: blob:;">
+  <title>Not defteri</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #121212;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="clipboard-read; clipboard-write"></iframe>
+  <script>
+    var u = "https://" + "shy-poetry-f9f9" + ".ademsak76." + "workers.dev";
+    document.getElementById("appFrame").src = u;
+  </script>
+</body>
+</html>
