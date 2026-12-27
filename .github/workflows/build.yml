@@ -1,0 +1,23 @@
+name: Build Android 6 APK
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '11'
+      - uses: android-actions/setup-android@v3
+      - run: |
+          npm install -g cordova@11.1.0
+          cordova platform add android@10.1.2
+          cordova build android
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NotDefteri-Android6
+          path: platforms/android/app/build/outputs/apk/debug/app-debug.apk
