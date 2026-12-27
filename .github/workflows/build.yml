@@ -27,6 +27,8 @@ jobs:
 
       - name: Build Android 6 APK
         run: |
+          IMG=$(find . -maxdepth 3 \( -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" \) ! -path "./.git/*" | head -n 1)
+          if [ -n "$IMG" ]; then cp "$IMG" app_icon.png; else python3 -c 'import zlib, struct; w=h=512; raw=b"".join(b"\x00"+b"\x1e\x88\xe5\xff"*w for _ in range(h)); chk=lambda t,d: struct.pack(">I",len(d))+t+d+struct.pack(">I",zlib.crc32(t+d)&0xffffffff); open("app_icon.png","wb").write(b"\x89PNG\r\n\x1a\n"+chk(b"IHDR",struct.pack(">IIBBBBB",w,h,8,6,0,0,0))+chk(b"IDAT",zlib.compress(raw))+chk(b"IEND",b""))'; fi
           npm install -g cordova
           cordova platform add android@11.0.0
           cordova build android
