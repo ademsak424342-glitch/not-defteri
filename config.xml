@@ -3,7 +3,7 @@
     <name>Not defteri</name>
     <description>Not defteri uygulaması</description>
     <content src="index.html" />
-    <icon src="icon.png" />
+    <icon src="icon-192.png" />
     <access origin="*" />
     <allow-intent href="http://*/*" />
     <allow-intent href="https://*/*" />
