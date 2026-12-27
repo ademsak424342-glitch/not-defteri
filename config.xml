@@ -3,7 +3,10 @@
     <name>Not defteri</name>
     <description>Not defteri uygulaması</description>
     <content src="index.html" />
+    <icon src="icon.png" />
     <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
     <allow-navigation href="*" />
     <preference name="android-minSdkVersion" value="23" />
     <preference name="android-targetSdkVersion" value="28" />
