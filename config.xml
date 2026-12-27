@@ -1,9 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<widget id="com.notdefteri.app" version="1.0.0" xmlns="http://w3.org">
+<widget id="com.notdefteri.app" version="1.0.0" xmlns="http://w3.org" xmlns:cdv="http://apache.org">
     <name>Not defteri</name>
+    <description>Not defteri uygulaması</description>
     <content src="index.html" />
     <access origin="*" />
     <allow-navigation href="*" />
-    <preference name="android-minSdkVersion" value="21" />
-    <preference name="android-targetSdkVersion" value="23" />
+    <preference name="android-minSdkVersion" value="23" />
+    <preference name="android-targetSdkVersion" value="33" />
 </widget>
