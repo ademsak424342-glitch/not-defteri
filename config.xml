@@ -7,7 +7,5 @@
     <allow-navigation href="*" />
     <preference name="android-minSdkVersion" value="23" />
     <preference name="android-targetSdkVersion" value="28" />
-    <preference name="android-compileSdkVersion" value="33" />
-    <preference name="AndroidWindowSplashScreenAnimatedIcon" value="www/index.html" />
-    <preference name="SplashScreenDelay" value="0" />
+    <preference name="android-compileSdkVersion" value="32" />
 </widget>
